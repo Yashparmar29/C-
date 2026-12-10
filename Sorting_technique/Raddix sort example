@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// Function to get the maximum value in the array
 int getMax(int arr[], int n) {
     int mx = arr[0];
     for (int i = 1; i < n; i++)
